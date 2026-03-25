@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Protege Mulher - Sistema de Denúncias</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Protege Mulher</h1>
+    <p>Sistema de apoio com denúncia e segurança</p>
+  </header>
+
+  <main class="container">
+    <section class="cards">
+      <article class="card">
+        <h2>📱 Nome do sistema</h2>
+        <p>Protege Mulher</p>
+      </article>
+
+      <article class="card">
+        <h2>🔧 Funcionalidades</h2>
+        <ul>
+          <li>Botão de emergência</li>
+          <li>Chat de ajuda</li>
+          <li>Cadastro de usuário</li>
+          <li>Localização</li>
+          <li>Denúncia anônima</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="demo">
+      <h2>Testar funcionalidades</h2>
+
+      <button id="emergenciaBtn" class="btn btn-vermelho">Botão de emergência</button>
+      <button id="denunciaBtn" class="btn">Denúncia anônima</button>
+
+      <div class="cards-flex">
+        <div class="widget">
+          <h3>Chat de ajuda</h3>
+          <div id="chat" class="chat-box"></div>
+          <input id="msgInput" type="text" placeholder="Digite sua mensagem" />
+          <button id="sendBtn" class="btn">Enviar</button>
+        </div>
+
+        <div class="widget">
+          <h3>Cadastro de usuário</h3>
+          <form id="cadastroForm">
+            <input type="text" id="nome" name="nome" placeholder="Nome" required>
+            <input type="email" id="email" name="email" placeholder="Email" required>
+            <input type="password" id="senha" name="senha" placeholder="Senha" required>
+            <button type="submit" class="btn">Cadastrar</button>
+          </form>
+        </div>
+
+        <div class="widget">
+          <h3>Localização</h3>
+          <p id="localizacaoTexto">Clique em Localização para obter sua posição.</p>
+          <button id="locBtn" class="btn">Obter localização</button>
+        </div>
+      </div>
+
+      <div id="alerta" class="alert" hidden></div>
+      <div id="saida" class="saida"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
